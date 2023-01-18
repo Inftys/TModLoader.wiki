@@ -1,3 +1,9 @@
+---
+
+[Terraria.ModLoader.ModItem Class Reference](https://docs.tmodloader.net/html_released/class_terraria_1_1_mod_loader_1_1_mod_item.html)
+
+---
+
 # `SetStaticDefaults`
 
 ```cs
@@ -34,8 +40,7 @@ public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, 
 
 扩展：
 1. `public static Projectile NewProjectileDirect(IEntitySource spawnSource, Vector2 position, Vector2 velocity, int type, int damage, float knockback, int owner = 255, float ai0 = 0, float ai1 = 0);`
-  
+
 `Projectile.NewProjectileDirect(source, position, velocity, type, damage, knockback, 255, 0 ,0);`
 
 ---
-
