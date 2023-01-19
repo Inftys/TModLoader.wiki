@@ -39,8 +39,8 @@ public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, 
 用于设置弹幕的行为方式
 
 扩展：
-1. `public static Projectile NewProjectileDirect(IEntitySource spawnSource, Vector2 position, Vector2 velocity, int type, int damage, float knockback, int owner = 255, float ai0 = 0, float ai1 = 0);`
+1. `Projectile.NewProjectileDirect(IEntitySource spawnSource, Vector2 position, Vector2 velocity, int type, int damage, float knockback, [int owner = 255], [float ai0 = 0], [float ai1 = 0])`
 
-`Projectile.NewProjectileDirect(source, position, velocity, type, damage, knockback, 255, 0 ,0);`
+2. `Dust.NewDustDirect(Vector2 Position, int Width, int Height, int Type, [float SpeedX = 0], [float SpeedY = 0], [int Alpha = 0], [Color newColor = default], [float Scale = 1])`
 
 ---
